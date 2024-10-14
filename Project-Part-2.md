@@ -9,3 +9,7 @@
 2024-10-14; Abhro - User Stories discussion, created different UI models for storyboarding
 
 2024-10-14; Abde - Worked with the team to figure out a proper UI, and discussed user stories
+
+2024-10-14; Chathila - Worked with the team classify risk level for each story and setting goals for halfway checkpoint
+
+2024-10-14; Chathila - Worked on the mock up screens for user login, creation and profile viewing/editing
