@@ -3,3 +3,5 @@
 2024-10-13; Abhro - Worked with group to complete CRC cards
 
 2024-10-13; An - Discussed problem description, create and review CRC cards
+
+2024-10-14; An - User Stories discussion, created UI models for different users
