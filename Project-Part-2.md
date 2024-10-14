@@ -13,3 +13,7 @@
 2024-10-14; Chathila - Worked with the team classify risk level for each story and setting goals for halfway checkpoint
 
 2024-10-14; Chathila - Worked on the mock up screens for user login, creation and profile viewing/editing
+
+Figma Link: 
+-https://www.figma.com/design/fYcI8bRXsAcVoNcJY9LwBh/CMPUT301-GroupProject?node-id=0-1&m=dev&t=XDL5yDAA6AVuqyH0-1
+-https://www.figma.com/proto/fYcI8bRXsAcVoNcJY9LwBh/CMPUT301-GroupProject?node-id=0-1&t=XDL5yDAA6AVuqyH0-1
