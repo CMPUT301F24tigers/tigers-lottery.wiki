@@ -1,0 +1,1 @@
+Pranav Penmetsa- Highlighted User Stories for halfway checkpoint and Working on designing mock ups for the UI (2024-10-14)
