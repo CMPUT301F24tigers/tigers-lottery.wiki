@@ -16,3 +16,7 @@
 
 2024-10-14; Kempes - Worked with team to create rough sketch of admin, entrant, and organizer views
 
+2024-10-14; Pranav Penmetsa- Highlighted User Stories for halfway checkpoint and Working on designing mock ups for the UI
+
+2024-10-20; An Huynh- Initialized peoject code, discussed database design and created some UI for few pages
+
