@@ -55,4 +55,10 @@
 1. Refined our idea of storing the data on each collection - but we still have think of a way to manage notifications.
 
 * Chathila - The Topbar and the Navigation tabs are implemented in main activity. The initial Admin fragment is setup along with the structural fragments that would come next
-* An and Pranav - Finished the Entrants dashboard and View and Edit user and facility profiles screen
+* An and Pranav - Finished the Entrants dashboard and View and Edit user and facility profiles screen\
+* Abde - Finished basic layouts for organizer view fragments
+
+## 2024-11-01 - Separate group work sessions
+
+* Abde - Working on the organizer fragment implementations for buttons and listviews etc.
+
