@@ -65,3 +65,6 @@
 
 * Abhro - Started working on organizer dashboard. Also created events DTO, and DB helper methods for organizer backend operations (fetching an organizer's events etc.)
 
+## 2024-11-02 - Separate group work sessions
+
+* Abhro - Implemented way to track Device ID, and handle user profile based on this (create new profile if there wasn't one etc). Fully finished organizer dashboard, also completed create/edit/delete events functionality.
