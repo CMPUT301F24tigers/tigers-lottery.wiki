@@ -72,6 +72,6 @@
 ## 2024-11-03 - Separate group work sessions + SCRUM meeting
 
 1. We discussed the current state of the project. The majority of the organizer work has been completed, as well as the majority of the admin work. We will now commence smaller stories that integrate into these two parts, as well as start building out the entrants side of things.
-1. We delegated out responsibilities and "deliverable" owners. Abhro is overseeing everything organizer related, Chathila is overseeing everything Admin related, An is overseeing everything Entrants related, Kempes/Pranav are overseeing the UML creation, and Abde/Pranav are overseeing everything related to testing. Note that this does not mean we are solely working on these parts only, rather that the corresponding people are "in charge" of driving that deliverable through.
+1. We delegated out responsibilities and "deliverable owners". Abhro is overseeing everything organizer related, Chathila is overseeing everything Admin related, An is overseeing everything Entrants related, Kempes/Pranav are overseeing the UML creation, and Abde/Pranav are overseeing everything related to testing. Note that this does not mean we are solely working on these parts only, rather that the corresponding people are "in charge" of driving that deliverable through.
 
 * Abhro - Implemented events detail page for the Organizer. Let's organizer view which entrants are waitlisted, invited, etc, as well as all other event details. 
