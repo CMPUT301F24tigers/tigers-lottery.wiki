@@ -63,3 +63,5 @@
 
 * Abde - Working on the organizer fragment implementations for buttons and listviews etc.
 
+* Abhro - Started working on organizer dashboard. Also created events DTO, and DB helper methods for organizer backend operations (fetching an organizer's events etc.)
+
