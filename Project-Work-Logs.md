@@ -53,6 +53,7 @@
 1. An and Pranav will work work on the Entrant side of the app.
 1. Chathila will work on all of the Admin features.
 1. Refined our idea of storing the data on each collection - but we still have think of a way to manage notifications.
+1. We decided to use DTO's and a db helper class to centralize backend operations, and ensure that we interact with Firestore in a unified way.
 
 * Chathila - The Topbar and the Navigation tabs are implemented in main activity. The initial Admin fragment is setup along with the structural fragments that would come next
 * An and Pranav - Finished the Entrants dashboard and View and Edit user and facility profiles screen\
