@@ -69,6 +69,8 @@
 
 * Abhro - Implemented way to track Device ID, and handle user profile based on this (create new profile if there wasn't one etc). Fully finished organizer dashboard, also completed create/edit/delete events functionality.
 
+* Chathila - Initialized the Admin menu options with user profile retrieval from firebase
+
 ## 2024-11-03 - Separate group work sessions + SCRUM meeting
 
 1. We discussed the current state of the project. The majority of the organizer work has been completed, as well as the majority of the admin work. We will now commence smaller stories that integrate into these two parts, as well as start building out the entrants side of things.
