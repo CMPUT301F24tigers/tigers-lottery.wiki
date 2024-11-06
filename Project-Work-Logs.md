@@ -80,6 +80,6 @@
 
 * Chathila - Implemented Admin functionality to retrieved all uses and removing a user from DB
 
-##2024-11-04 - Separate work sessions
+## 2024-11-04 - Separate work sessions
 
 * Abde started on the javaDocs and the jUnit testing for all files.
