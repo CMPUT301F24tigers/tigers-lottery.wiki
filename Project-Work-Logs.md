@@ -79,3 +79,7 @@
 * Abhro - Implemented events detail page for the Organizer. Let's organizer view which entrants are waitlisted, invited, etc, as well as all other event details. 
 
 * Chathila - Implemented Admin functionality to retrieved all uses and removing a user from DB
+
+##2024-11-04 - Separate work sessions
+
+* Abde started on the javaDocs and the jUnit testing for all files.
