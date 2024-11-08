@@ -102,6 +102,9 @@
   system.
 * Abhro - completed functionality for allowing organizers to clear entrants from waiting list, invited list, and declined list, as well as UI improvements. Oversaw and ensured organizer portion of app meets specifications.
 
+## 2024-11-08 - Project Part 3 touch ups
+
+* Chathila - Fixed some logicals issues when joining events and did some bug fixes
 
 
 
