@@ -3,5 +3,9 @@
 
 ## UML
 
+- https://lucid.app/lucidchart/5ea6046a-0708-47b0-bf1b-7dcc11efdc00/edit?viewport_loc=-2416%2C-2805%2C10794%2C5014%2CHWEp-vi-RSFO&invitationId=inv_6daa3480-da12-436a-96b4-b54d28878f05
+
+![UML class](https://github.com/user-attachments/assets/fb1943a4-53fb-42a4-a912-753cdf4f6f3e)
+
 
 
