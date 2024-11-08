@@ -87,3 +87,13 @@
 ## 2024-11-05 - Group Work Session + Team Alignment Meeting
 
 * Chathila - Updated the team on the progress on the Admin side of the issues for half way check point. By EOD I was able to Finish Event retrieval and Event deletion by and Admin. Also added a procedure to authenticate a user as an Admin
+
+## 2024-11-08 - Separate group work sessions
+
+*Abde was responsible for finalizing ProfileTesting, implementing updates for OrganizerTests, and working on the JavaDocs to ensure thorough documentation of the codebase.
+
+*Kempes and Pranav worked collaboratively on completing and refining the UML diagrams, ensuring clarity and accuracy for all components of the system.
+
+
+
+
