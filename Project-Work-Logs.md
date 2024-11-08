@@ -90,9 +90,9 @@
 
 ## 2024-11-08 - Separate group work sessions
 
--Abde was responsible for finalizing ProfileTesting, implementing updates for OrganizerTests, and working on the JavaDocs to ensure thorough documentation of the codebase.
+Abde - responsible for finalizing ProfileTesting, implementing updates for OrganizerTests, and working on the JavaDocs to ensure thorough documentation of the codebase.
 
--Kempes and Pranav worked collaboratively on completing and refining the UML diagrams, ensuring clarity and accuracy for all components of the system.
+Kempes and Pranav - worked collaboratively on completing and refining the UML diagrams, ensuring clarity and accuracy for all components of the system.
 
 
 
