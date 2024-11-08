@@ -93,12 +93,15 @@
 1. Touched base one last time base before the project half-way point deadline. Connected with Carlin about what he's expecting in terms of requirements and what's wanted from us by Friday 4:00 pm. 
 
 * Abde - Completed a majority of the action tests.
+* Abhro - Completed functionality to incorporate posters into the organizer side. Organizers can upload posters, edit posters, and view them as well in event details. Also built out full lottery functionality to pick users from waitlisted, and invite them (notification not done as this was not part of the halfway reqs). 
 
 ## 2024-11-07 - Continued individual work
 
 * Abde - Completed javaDocs, helped review UML diagram
 * Kempes and Pranav - worked collaboratively on completing and refining the UML diagrams, ensuring clarity and accuracy for all components of the 
   system.
+* Abhro - completed functionality for allowing organizers to clear entrants from waiting list, invited list, and declined list, as well as UI improvements. Oversaw and ensured organizer portion of app meets specifications.
+
 
 
 
