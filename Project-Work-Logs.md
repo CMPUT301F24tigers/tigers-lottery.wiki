@@ -71,6 +71,8 @@
 
 * Chathila - Initialized the Admin menu options with user profile retrieval from firebase
 
+* An - Implement feature to track user based on device ID and using it as identification method in database
+
 ## 2024-11-03 - Separate group work sessions + SCRUM meeting
 
 1. We discussed the current state of the project. The majority of the organizer work has been completed, as well as the majority of the admin work. We will now commence smaller stories that integrate into these two parts, as well as start building out the entrants side of things.
@@ -80,6 +82,8 @@
 
 * Chathila - Implemented Admin functionality to retrieved all uses and removing a user from DB
 
+* An - Bringing up features allowing users to sign up for entrants profile
+
 ## 2024-11-04 - Separate work sessions
 
 * Abde started on the javaDocs and the jUnit testing for all files.
@@ -88,12 +92,14 @@
 
 * Chathila - Updated the team on the progress on the Admin side of the issues for half way check point. By EOD I was able to Finish Event retrieval and Event deletion by and Admin. Also added a procedure to authenticate a user as an Admin
 * Abde - Continued working javaDocs and action testing, added button to temporarily join an event without using QRCode.
+*An - Started working on event details screen for users
 
 ## 2024-11-06 - Major group meeting + Continued work on individual assignments
 1. Touched base one last time base before the project half-way point deadline. Connected with Carlin about what he's expecting in terms of requirements and what's wanted from us by Friday 4:00 pm. 
 
 * Abde - Completed a majority of the action tests.
 * Abhro - Completed functionality to incorporate posters into the organizer side. Organizers can upload posters, edit posters, and view them as well in event details. Also built out full lottery functionality to pick users from waitlisted, and invite them (notification not done as this was not part of the halfway reqs). 
+*An - Finished implementing features allowing users to leave waiting list and accept/decline invitation.
 
 ## 2024-11-07 - Continued individual work
 
