@@ -74,7 +74,7 @@
 ## 2024-11-03 - Separate group work sessions + SCRUM meeting
 
 1. We discussed the current state of the project. The majority of the organizer work has been completed, as well as the majority of the admin work. We will now commence smaller stories that integrate into these two parts, as well as start building out the entrants side of things.
-1. We delegated out responsibilities and "deliverable owners". Abhro is overseeing everything organizer related, Chathila is overseeing everything Admin related, An is overseeing everything Entrants related, Kempes/Pranav are overseeing the UML creation, and Abde/Pranav are overseeing everything related to testing. Note that this does not mean we are solely working on these parts only, rather that the corresponding people are "in charge" of driving that deliverable through.
+2. We delegated out responsibilities and "deliverable owners". Abhro is overseeing everything organizer related, Chathila is overseeing everything Admin related, An is overseeing everything Entrants related, Kempes/Pranav are overseeing the UML creation, and Abde/Pranav are overseeing everything related to testing. Note that this does not mean we are solely working on these parts only, rather that the corresponding people are "in charge" of driving that deliverable through.
 
 * Abhro - Implemented events detail page for the Organizer. Let's organizer view which entrants are waitlisted, invited, etc, as well as all other event details. 
 
@@ -87,12 +87,18 @@
 ## 2024-11-05 - Group Work Session + Team Alignment Meeting
 
 * Chathila - Updated the team on the progress on the Admin side of the issues for half way check point. By EOD I was able to Finish Event retrieval and Event deletion by and Admin. Also added a procedure to authenticate a user as an Admin
+* Abde - Continued working javaDocs and action testing, added button to temporarily join an event without using QRCode.
 
-## 2024-11-08 - Separate group work sessions
+## 2024-11-06 - Major group meeting + Continued work on individual assignments
+1. Touched base one last time base before the project half-way point deadline. Connected with Carlin about what he's expecting in terms of requirements and what's wanted from us by Friday 4:00 pm. 
 
-Abde - responsible for finalizing ProfileTesting, implementing updates for OrganizerTests, and working on the JavaDocs to ensure thorough documentation of the codebase.
+* Abde - Completed a majority of the action tests.
 
-Kempes and Pranav - worked collaboratively on completing and refining the UML diagrams, ensuring clarity and accuracy for all components of the system.
+## 2024-11-07 - Continued individual work
+
+* Abde - Completed javaDocs, helped review UML diagram
+* Kempes and Pranav - worked collaboratively on completing and refining the UML diagrams, ensuring clarity and accuracy for all components of the 
+  system.
 
 
 
