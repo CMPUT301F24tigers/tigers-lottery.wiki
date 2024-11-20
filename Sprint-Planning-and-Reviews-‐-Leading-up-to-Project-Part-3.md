@@ -76,3 +76,11 @@ This sprint leads a few days before the submission for Project Part 3. The goals
 - Finish our UML
 
 Ahead of the submission, we successfully completed all of our sprint goals already. Further sprint planning meetings will take place soon to detail our next few plans.
+
+
+***
+
+
+### Sprint 4 - November 19, 2024 to November 26, 2024
+
+During this sprint we discussed our plan to finish project part 4. We aim to have all functionality done by November 26th. We will spend the beginning of this sprint working on the QR functionality, the geolocation functionality, and other miscellaneous tasks. 
