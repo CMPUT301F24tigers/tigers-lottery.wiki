@@ -84,3 +84,10 @@ Ahead of the submission, we successfully completed all of our sprint goals alrea
 ### Sprint 4 - November 19, 2024 to November 26, 2024
 
 During this sprint we discussed our plan to finish project part 4. We aim to have all functionality done by November 26th. We will spend the beginning of this sprint working on the QR functionality, the geolocation functionality, and other miscellaneous tasks. 
+
+### Sprint 5 - November 27, 2024 to December 2, 2024
+
+Going into the last week of the project, we are looking to complete the last few user stories: User stories are planned to be completed by thursday, and bug tweaking along with more UI enhancements follow after that.
+
+![image](https://github.com/user-attachments/assets/6f8fb1d6-1b4f-4242-ab95-db600bc28b71)
+
