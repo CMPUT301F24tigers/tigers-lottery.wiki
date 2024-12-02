@@ -10,5 +10,5 @@ https://lucid.app/lucidchart/ceeea6c4-f3a5-4fd8-9529-84888d5308af/edit?viewport_
 
 
 ## Code Documentation : JavaDocs
-- JavaDocs can be found in the main page of the Project Part 4 Branch
+- JavaDocs can be found in the root directory of the main branch
 
