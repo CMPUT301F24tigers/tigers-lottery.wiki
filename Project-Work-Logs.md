@@ -112,6 +112,19 @@
 
 * Chathila - Fixed some logicals issues when joining events and did some bug fixes
 
+## 2024-11-18 - Task distribution and Planning for Project Part 4
+
+* We distributed the remainder of the user stories complete and assigned it to members
+
+## 2024-11-23 - Notification Modelling and Dispatch Plan
+
+* We focused on creating a robust plan for handling the notifications that is to be dispatched by the Admin and the Organizer. We agreed to use a DTO for notifications like we already do with users and events. We also agreed to have a notifications fragment that could be accessed at the Topbar of our application
+
+## 2024-12-01 - Application test run / Merging final features
+
+* Focused on doing a prototype run of the application. to ensure that we comply with all the mentioned user stories for this application.
+* Addressed bugs as we found them
+* Completed all the notification dispatch logic from the organizer and the Admin
 
 
 
