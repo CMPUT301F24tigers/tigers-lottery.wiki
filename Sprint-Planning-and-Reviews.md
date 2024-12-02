@@ -93,22 +93,22 @@ Ahead of the submission, we successfully completed all of our sprint goals alrea
 
 During this sprint we discussed our plan to finish project part 4. We aim to have all functionality done by November 26th. We will spend the beginning of this sprint working on the QR functionality, the geolocation functionality, and other miscellaneous tasks. 
 
-QR functionality (Abde, Pranav, Kempes): The deadline for the user stories regarding QR Code work is on November 25th, we hope that by putting out QRCode funvtionality earlier out, app testing comes a lot easier.
+- QR functionality (Abde, Pranav, Kempes): The deadline for the user stories regarding QR Code work is on November 25th, we hope that by putting out QRCode funvtionality earlier out, app testing comes a lot easier.
 
-Geolocation tasks (Abhro, Chathila): User stories regarding geolocation have a softer deadline with November 26th being the goal but not mandatory, due to difficulty of implementation.
+- Geolocation tasks (Abhro, Chathila): User stories regarding geolocation have a softer deadline with November 26th being the goal but not mandatory, due to difficulty of implementation.
 
-Notifications (Abhro): Starting on the notifications during this week but will be pushed to next week for finishing.
+- Notifications (Abhro): Starting on the notifications during this week but will be pushed to next week for finishing.
 
-Miscellaneous QOL + App design tweaks (An): Continuous work on improving small tweaks along with app life.
+- Miscellaneous QOL + App design tweaks (An): Continuous work on improving small tweaks along with app life.
 
 ### Sprint 5 - November 27, 2024 to December 2, 2024
 
 Going into the last week of the project, we are looking to complete the last few user stories: User stories are planned to be completed by thursday, and bug tweaking along with more UI enhancements follow after that. We agreed to start working on all of the remaining deliverables and have a hard deadline of December 1st at night.
 
-App UI (Kempes, Abde, Pranav): Whole UI revamp for the app.
-Testing (Abde, Pranav, Abhro): Tests for the different fragments' views and databaseHelper tests
-Minor tweaks (An): Still going with quality of life changes, debugging, and general app improvements.
-Geolocation/Notification final tweaks (Chathila, An, Abhro): Getting out admin side notifications along with some minor tweaks to geolocation views.
+- App UI (Kempes, Abde, Pranav): Whole UI revamp for the app.
+- Testing (Abde, Pranav, Abhro): Tests for the different fragments' views and databaseHelper tests
+- Minor tweaks (An): Still going with quality of life changes, debugging, and general app improvements.
+- Geolocation/Notification final tweaks (Chathila, An, Abhro): Getting out admin side notifications along with some minor tweaks to geolocation views.
 
 ![image](https://github.com/user-attachments/assets/6f8fb1d6-1b4f-4242-ab95-db600bc28b71)
 
