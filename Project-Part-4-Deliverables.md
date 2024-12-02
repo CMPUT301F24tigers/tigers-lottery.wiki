@@ -1,6 +1,6 @@
 ## Storyboarding and UI Mockups: Figma Chart
 
-- https://www.figma.com/design/fYcI8bRXsAcVoNcJY9LwBh/CMPUT301-GroupProject?node-id=0-1&t=XD5AMNSTO5jhxMHN-1
+- https://www.figma.com/design/fYcI8bRXsAcVoNcJY9LwBh/CMPUT301-GroupProject?node-id=27-872&node-type=canvas&t=GWsh1Rx4JPsmLSx4-0
 
 ![CMPUT301-GroupProject](https://github.com/user-attachments/assets/cb5ab164-3c43-435a-95e3-354c6c54c285)
 
