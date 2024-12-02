@@ -16,6 +16,14 @@ End Date: Tuesday, November 5, 2024
 Start Date: Wednesday, November 6, 2024
 End Date: Tuesday, November 19, 2024
 
+**Sprint 4:**
+Start Date: Wednesday, November 20, 2024
+End Date: Tuesday, November 26, 2024
+
+**Sprint 5:**
+Start Date: Wednesday, November 27, 2024
+End Date: Tuesday, December 2, 2024
+
 Please note that we initially write down our thoughts during our planning phase, however this document is reviewed, reworded, and improved during our review phase of the sprint.
 
 
@@ -81,7 +89,7 @@ Ahead of the submission, we successfully completed all of our sprint goals alrea
 ***
 
 
-### Sprint 4 - November 19, 2024 to November 26, 2024
+### Sprint 4 - November 20, 2024 to November 26, 2024
 
 During this sprint we discussed our plan to finish project part 4. We aim to have all functionality done by November 26th. We will spend the beginning of this sprint working on the QR functionality, the geolocation functionality, and other miscellaneous tasks. 
 
